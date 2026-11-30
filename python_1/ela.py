@@ -1,4 +1,4 @@
-title="WAR"
+title = "WAR"
 topic=("International News")
 page=5 
 news= ["War", "AI", "Global Warming", "Politics", "Sports"]
