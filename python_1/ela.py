@@ -2,16 +2,20 @@ title="WAR"
 topic=("International News")
 page=5 
 news= ["War", "AI", "Global Warming", "Politics", "Sports"]
-for page in news:
-    print(page)
+for news_67 in news:
+    print(news_67)
 def show_page(title, description, button):
 #this is the only function
     print(title)
     print(description)
-    while input("Type " + button + ": ") != button:
-        pass
-
-
+    #If the typed in word is not what it supposed to be, then ask the question again.
+    while True:
+        answer=input("Type " + button + ": ") 
+        if answer==button:
+            break
+        else:
+            pass
+#this will go on repeatedly
 while True:
     print(topic)
     input("Press Enter to start")
